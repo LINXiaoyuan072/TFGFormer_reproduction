@@ -1,0 +1,83 @@
+{
+  "status": "completed",
+  "arguments": {
+    "data": "data/processed/hardanger_paper_random",
+    "protocol": "configs/protocols/released_code_exact.json",
+    "scenario": "S25",
+    "seed": 0,
+    "output": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/results/course_reproduction/hardanger_full/TFGFormer/S25/seed_0_resume_epoch58_v2",
+    "device": "cuda:0",
+    "epochs": 200,
+    "variant": "full",
+    "model": "TFGFormer",
+    "gate_layout": null,
+    "frequency_weight": null,
+    "learning_rate": null,
+    "clip_grad": null,
+    "resume_from": "results/course_reproduction/hardanger_full/TFGFormer/S25/seed_0_resume_epoch36/best.pt",
+    "start_epoch": 58
+  },
+  "resolved": {
+    "epochs": 200,
+    "learning_rate": 0.001,
+    "frequency_weight": 1.0,
+    "spatial_weight": 1.0,
+    "gradient_clip_norm": null,
+    "gate_layout": "released",
+    "explicit_mask": false,
+    "start_epoch": 58,
+    "warm_start": true,
+    "optimizer_state_restored": false
+  },
+  "config": {
+    "protocol": "released_code_exact",
+    "purpose": "Execute the released Hardanger training semantics while adding auditable pairing and outputs.",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 200,
+    "optimizer": "Adam",
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "spatial_weight": 1.0,
+    "frequency_weight": 1.0,
+    "train_drop_last": true,
+    "validation_shuffle": true,
+    "validation_drop_last": true,
+    "explicit_mask": false,
+    "gate_layout": "released",
+    "epoch_reseed_42": true,
+    "gradient_clip_norm": null,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "protocol_sha256": "a8dd0a0de26014f3b106cab114755dd841747bcd0de40baf10435575253f35b9",
+  "manifest_sha256": "c6733f143b0184d67959555938b01562536b1deacf25bc97afc56fd0a13b470e",
+  "parameter_count": 1805741,
+  "changed_gates": 0,
+  "model_provenance": {
+    "implementation_provenance": "author released TFGFormer source"
+  },
+  "environment": {
+    "python": "3.10.22 (main, Oct  1 2026, 20:14:04) [GCC 14.3.0]",
+    "torch": "2.3.0+cu121",
+    "numpy": "1.26.4",
+    "gpu": "NVIDIA L20"
+  },
+  "split_counts": {
+    "train": 68100,
+    "val": 19457,
+    "test": 9730
+  },
+  "last_epoch": 200,
+  "best_epoch_so_far": 195,
+  "best_val_loss_so_far": 4.067584226459019e-08,
+  "best_epoch": 195,
+  "elapsed_seconds": 128474.5241586417
+}

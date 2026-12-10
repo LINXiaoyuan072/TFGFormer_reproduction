@@ -1,0 +1,19 @@
+{
+  "protocol": "released_code_exact",
+  "purpose": "Execute the released Hardanger training semantics while adding auditable pairing and outputs.",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "epochs": 200,
+  "optimizer": "Adam",
+  "adam_betas": [0.9, 0.999],
+  "spatial_weight": 1.0,
+  "frequency_weight": 1.0,
+  "train_drop_last": true,
+  "validation_shuffle": true,
+  "validation_drop_last": true,
+  "explicit_mask": false,
+  "gate_layout": "released",
+  "epoch_reseed_42": true,
+  "gradient_clip_norm": null,
+  "seeds": [0, 1, 2, 3, 4]
+}

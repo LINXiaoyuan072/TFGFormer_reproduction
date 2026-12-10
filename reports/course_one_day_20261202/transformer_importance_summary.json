@@ -1,0 +1,53 @@
+{
+  "efficiency_seconds_per_executed_epoch": {
+    "TFGFormer": {
+      "mean": 55.33831682581819,
+      "sample_std": 1.3418983387873487
+    },
+    "standard_mha": {
+      "mean": 77.18463189107676,
+      "sample_std": 0.2988261982280588
+    },
+    "without_msdf": {
+      "mean": 27.14608130517105,
+      "sample_std": 0.8837178283410505
+    },
+    "DilateFormer": {
+      "mean": 31.277536837334434,
+      "sample_std": 2.7720396951696418
+    }
+  },
+  "TFGFormer_vs_standard_MHA_time_reduction_percent": 28.303970013212176,
+  "pareto_rows": [
+    {
+      "model": "TFGFormer",
+      "time_mean_seconds_per_epoch": 55.33831682581819,
+      "time_sample_std": 1.3418983387873487,
+      "RE_mean": 0.05128862811562937,
+      "RE_sample_std": 0.0022077635396076795
+    },
+    {
+      "model": "standard_mha",
+      "time_mean_seconds_per_epoch": 77.18463189107676,
+      "time_sample_std": 0.2988261982280588,
+      "RE_mean": 0.058300963900746794,
+      "RE_sample_std": 0.0013203178935334461
+    },
+    {
+      "model": "without_msdf",
+      "time_mean_seconds_per_epoch": 27.14608130517105,
+      "time_sample_std": 0.8837178283410505,
+      "RE_mean": 0.05809927151678024,
+      "RE_sample_std": 0.00033721877176998865
+    },
+    {
+      "model": "DilateFormer",
+      "time_mean_seconds_per_epoch": 31.277536837334434,
+      "time_sample_std": 2.7720396951696418,
+      "RE_mean": 0.0757406914404496,
+      "RE_sample_std": 0.021147028030378483
+    }
+  ],
+  "sensorwise_rows": 108,
+  "claim_boundary": "TFGFormer/MSDF is faster than standard global MHA, not faster than every baseline; elapsed time includes fixed evaluation/report overhead."
+}

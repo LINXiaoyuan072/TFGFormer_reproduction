@@ -1,0 +1,20 @@
+{
+  "protocol": "course_one_day",
+  "purpose": "One-day controlled Transformer comparison on a fixed cross-month subset; not a strict paper protocol.",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "epochs": 100,
+  "early_stopping_patience": 30,
+  "optimizer": "Adam",
+  "adam_betas": [0.9, 0.999],
+  "spatial_weight": 1.0,
+  "frequency_weight": 1.0,
+  "train_drop_last": true,
+  "validation_shuffle": false,
+  "validation_drop_last": false,
+  "explicit_mask": false,
+  "gate_layout": "released",
+  "epoch_reseed_42": true,
+  "gradient_clip_norm": null,
+  "seeds": [0, 1, 2]
+}

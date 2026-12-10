@@ -41,3 +41,19 @@ CUDA 库复用脚本仅用于原开发机环境重建；新机器应优先按 re
 
 
 源码与权利说明见 [UPSTREAM.json](UPSTREAM.json) 和 [DATA_AND_ENVIRONMENT.md](DATA_AND_ENVIRONMENT.md)。
+
+## 2026-12 完整复现发布包
+
+本仓库现已加入两组经过筛选的复现材料：
+
+- `reports/course_reproduction/S25_paper_comparison/`：Hardanger 全库 S25 单次 200 epoch 复现，与论文指标、训练曲线、重建效果及训练配置的对比图表。
+- `reports/course_one_day_20261202/`：一天计划 24 次实验的全部汇总图、CSV、JSON 和结果解读。
+- `checkpoints/full_S25/best.pt`：全库 S25 单次实验的最佳权重（best epoch 195）。
+- `checkpoints/course_one_day_20261202/`：24 次正式实验各自的最佳权重，仅含 `best.pt`，不含续训用 `last.pt`。
+- `published_results/`：与上述 25 个权重逐一对应的 `run.json`、`history.json` 和 `metrics.json`。
+- `docs/full_reproduction/`：完整复现流程、论文精读和小组分享说明。
+- `scripts/full_reproduction/`：全库审计、数据构建、训练、评估、消融和绘图代码。
+
+24 次实验由以下矩阵组成：TFGFormer 与 DilateFormer 分别运行 S25/S50/S75 × 3 seeds，共 18 次；Standard-MHA 与 Without-MSDF 分别运行 S75 × 3 seeds，共 6 次。文件清单和使用边界见 [PUBLISHED_ARTIFACTS.md](PUBLISHED_ARTIFACTS.md)。
+
+> 注意：仓库不包含 Hardanger 原始数据、预处理后的大型数组、`test_predictions.npz`、虚拟环境或续训 checkpoint。数据应按文档下载和构建。上游网络代码仍按 `RIGHTS.md` 的方式从固定来源恢复，未在本仓库重复分发。

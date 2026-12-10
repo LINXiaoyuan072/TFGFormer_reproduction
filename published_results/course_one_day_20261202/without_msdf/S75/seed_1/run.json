@@ -1,0 +1,85 @@
+{
+  "status": "completed",
+  "arguments": {
+    "data": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/processed/hardanger_course_one_day",
+    "protocol": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/configs/protocols/course_one_day.json",
+    "scenario": "S75",
+    "seed": 1,
+    "output": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/results/course_one_day_20261202/without_msdf/S75/seed_1",
+    "device": "cuda:0",
+    "epochs": null,
+    "variant": "without_msdf",
+    "model": "TFGFormer",
+    "gate_layout": null,
+    "frequency_weight": null,
+    "learning_rate": null,
+    "clip_grad": null,
+    "early_stopping_patience": null,
+    "resume_from": null,
+    "start_epoch": null
+  },
+  "resolved": {
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "frequency_weight": 1.0,
+    "spatial_weight": 1.0,
+    "gradient_clip_norm": null,
+    "gate_layout": "released",
+    "explicit_mask": false,
+    "early_stopping_patience": 30,
+    "start_epoch": 0,
+    "warm_start": false,
+    "optimizer_state_restored": false
+  },
+  "config": {
+    "protocol": "course_one_day",
+    "purpose": "One-day controlled Transformer comparison on a fixed cross-month subset; not a strict paper protocol.",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 100,
+    "early_stopping_patience": 30,
+    "optimizer": "Adam",
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "spatial_weight": 1.0,
+    "frequency_weight": 1.0,
+    "train_drop_last": true,
+    "validation_shuffle": false,
+    "validation_drop_last": false,
+    "explicit_mask": false,
+    "gate_layout": "released",
+    "epoch_reseed_42": true,
+    "gradient_clip_norm": null,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "protocol_sha256": "36cf68f529b1d1f1ce4d1b572c3c99cac5499e7bb6ed8c1eeb1de66314eab9fa",
+  "manifest_sha256": "440fe643cf7044ef6d2a0e3fe1c5f239176de93fb8bc9a7f07627278e5bdc9da",
+  "parameter_count": 1805741,
+  "changed_gates": 0,
+  "model_provenance": {
+    "implementation_provenance": "author released TFGFormer source"
+  },
+  "environment": {
+    "python": "3.10.22 (main, Oct  1 2026, 20:14:04) [GCC 14.3.0]",
+    "torch": "2.3.0+cu121",
+    "numpy": "1.26.4",
+    "gpu": "NVIDIA L20"
+  },
+  "split_counts": {
+    "train": 4000,
+    "val": 1000,
+    "test": 2000
+  },
+  "last_epoch": 100,
+  "best_epoch_so_far": 97,
+  "best_val_loss_so_far": 2.0229491774443888e-06,
+  "best_epoch": 97,
+  "stopped_early": false,
+  "elapsed_seconds": 2663.5116818770766
+}

@@ -18,6 +18,15 @@ install/
 *.pth
 *.ckpt
 *.safetensors
+
+# Curated, publication-ready checkpoints explicitly selected for this repository.
+# Raw/intermediate checkpoints remain ignored by the rules above.
+!checkpoints/
+!checkpoints/full_S25/
+!checkpoints/full_S25/best.pt
+!checkpoints/course_one_day_20261202/
+!checkpoints/course_one_day_20261202/**/
+!checkpoints/course_one_day_20261202/**/best.pt
 *.mcap
 *.bag
 *.db3

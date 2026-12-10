@@ -1,0 +1,60 @@
+{
+  "run": "results/course_reproduction/hardanger_full/TFGFormer/S25/seed_0_resume_epoch58_v2",
+  "comparison_metric_scope": "official-style batch-mean global",
+  "paper_sample_size": 5,
+  "reproduction_sample_size": 1,
+  "metrics": {
+    "MAE": {
+      "paper_runs": [
+        0.000106,
+        9.6e-05,
+        0.0001,
+        0.000108,
+        8.5e-05
+      ],
+      "paper_mean": 9.9e-05,
+      "paper_sample_std": 9.165151389911677e-06,
+      "reproduction": 4.527642626647816e-05,
+      "reproduction_vs_paper_percent": -54.2662360944665
+    },
+    "RMSE": {
+      "paper_runs": [
+        0.000298,
+        0.000272,
+        0.000292,
+        0.000306,
+        0.000254
+      ],
+      "paper_mean": 0.00028440000000000003,
+      "paper_sample_std": 2.113764414498456e-05,
+      "reproduction": 0.00014169977364629228,
+      "reproduction_vs_paper_percent": -50.17588831002382
+    },
+    "RE": {
+      "paper_runs": [
+        0.0145,
+        0.013203,
+        0.014204,
+        0.014888,
+        0.01235
+      ],
+      "paper_mean": 0.013829,
+      "paper_sample_std": 0.00103581658608076,
+      "reproduction": 0.008937007682657094,
+      "reproduction_vs_paper_percent": -35.37488117248467
+    }
+  },
+  "diagnostic_selection": {
+    "selected_sample_index": 414,
+    "selected_window_id_rank": "median missing-channel RMSE",
+    "selected_channel_one_based": 2,
+    "missing_channels_one_based": [
+      2,
+      8,
+      11,
+      13
+    ],
+    "selected_sample_rmse_g": 0.00021227389515843242
+  },
+  "interpretation_limit": "The reproduction is a single run and may differ from the paper in exact months, split, seed, and optimizer trajectory; compare scale and trend, not superiority."
+}

@@ -1,0 +1,13 @@
+model,seed,executed_epochs_in_this_process,elapsed_seconds,effective_seconds_per_executed_epoch,parameter_count_recorded,note
+TFGFormer,0,45,2529.063900396228,56.201420008805066,1805741,elapsed time includes fixed test evaluation and report generation
+TFGFormer,1,55,3081.1663942337036,56.02120716788552,1805741,elapsed time includes fixed test evaluation and report generation
+TFGFormer,2,100,5379.2323300763965,53.79232330076397,1805741,elapsed time includes fixed test evaluation and report generation
+standard_mha,0,100,7749.203049391508,77.49203049391508,1793069,elapsed time includes fixed test evaluation and report generation
+standard_mha,1,100,7716.667746424675,77.16667746424675,1793069,elapsed time includes fixed test evaluation and report generation
+standard_mha,2,100,7689.518771506846,76.89518771506846,1793069,elapsed time includes fixed test evaluation and report generation
+without_msdf,0,100,2663.6616706848145,26.636616706848145,1805741,elapsed time includes fixed test evaluation and report generation
+without_msdf,1,100,2663.5116818770766,26.635116818770765,1805741,elapsed time includes fixed test evaluation and report generation
+without_msdf,2,100,2816.6510389894247,28.166510389894245,1805741,elapsed time includes fixed test evaluation and report generation
+DilateFormer,0,100,3447.8086002096534,34.47808600209653,1651169,elapsed time includes fixed test evaluation and report generation
+DilateFormer,1,84,2489.5639533922076,29.637666111811996,1651169,elapsed time includes fixed test evaluation and report generation
+DilateFormer,2,100,2971.6858398094773,29.71685839809477,1651169,elapsed time includes fixed test evaluation and report generation

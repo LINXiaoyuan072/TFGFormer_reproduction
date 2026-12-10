@@ -1,0 +1,13 @@
+{
+  "runs_root": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/results/course_one_day_20261202",
+  "output": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/reports/course_one_day_20261202",
+  "completed_runs": 24,
+  "independent_seeds_per_group": 3,
+  "figure_trace_selection": {
+    "sample_index": 598,
+    "sensor_1based": 5,
+    "selection": "median TFGFormer sample RMSE; median missing-sensor RMSE within that sample"
+  },
+  "spectral_run_count": 6,
+  "metric_scope_for_paper_comparison": "official_batch_mean_global"
+}
