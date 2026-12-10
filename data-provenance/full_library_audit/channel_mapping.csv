@@ -1,0 +1,17 @@
+model_channel_1based,logger_channel,sensor_name,component,unit,location
+1,2,H1 Vest,z,g,inside bridge deck
+2,1,H1 East,z,g,inside bridge deck
+3,3,H2 Vest,z,g,inside bridge deck
+4,4,H3 East,z,g,inside bridge deck
+5,5,H3 Vest,z,g,inside bridge deck
+6,6,H4 East,z,g,inside bridge deck
+7,7,H4 Vest,z,g,inside bridge deck
+8,8,H5 East,z,g,inside bridge deck
+9,9,H5 Vest,z,g,inside bridge deck
+10,10,H6 East,z,g,inside bridge deck
+11,11,H6 Vest,z,g,inside bridge deck
+12,12,H7 East,z,g,inside bridge deck
+13,13,H7 Vest,z,g,inside bridge deck
+14,14,H8 East,z,g,inside bridge deck
+15,16,H9 Vest,z,g,inside bridge deck
+16,15,H9 East,z,g,inside bridge deck

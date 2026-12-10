@@ -1,0 +1,12 @@
+{
+  "dataset": "Hardanger Bridge official MidFreq",
+  "channels": 16,
+  "axis": "Z",
+  "sample_rate_hz": 10,
+  "trim_initial_samples_per_record": 867,
+  "window_length": 1024,
+  "stride": 1024,
+  "extra_filtering": "none",
+  "normalization": "none",
+  "nonfinite_policy": "drop affected window"
+}

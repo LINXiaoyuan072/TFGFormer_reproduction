@@ -43,7 +43,18 @@ published_results/course_one_day_20261202/<model>/<scenario>/seed_<n>/
 
 未上传的内容包括原始/处理后数据、`test_predictions.npz`、`last.pt`、优化器状态、虚拟环境、缓存和 smoke/incomplete 实验。
 
-## 4. 权重加载示例
+## 4. 数据划分与审计证据
+
+为保证删除本地大型数据后仍能复核实验，仓库还保存：
+
+- `data-provenance/splits/hardanger_paper_random/`：全库 S25 实验的精确 7:2:1 窗口划分、mask、预处理和统计信息。
+- `data-provenance/splits/hardanger_course_one_day/`：一天计划 24 次实验使用的 4000/1000/2000 窗口清单。
+- `data-provenance/full_library_audit/`：全月归档与记录审计，但不包含 4.9 GB HDF5 窗口缓存。
+- `data-provenance/download_records/`：58 个公开压缩包的来源、大小和 SHA-256 校验记录。
+
+这些清单不包含实际振动数组；原始数据仍需从官方来源下载。
+
+## 5. 权重加载示例
 
 权重文件是 PyTorch checkpoint 字典，模型状态位于 `model` 字段：
 

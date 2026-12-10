@@ -1,0 +1,513 @@
+{
+  "archive_count": 56,
+  "record_count": 7569,
+  "accepted_record_count": 6969,
+  "excluded_record_count": 600,
+  "window_count": 97287,
+  "archives": [
+    {
+      "archive": "MidFreq_2013_12.zip",
+      "mat_records": 831,
+      "accepted_records": 831,
+      "excluded_records": 0,
+      "accepted_windows": 5678,
+      "elapsed_seconds": 41.7059388756752,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2013_12.h5"
+    },
+    {
+      "archive": "MidFreq_2014_1.zip",
+      "mat_records": 281,
+      "accepted_records": 281,
+      "excluded_records": 0,
+      "accepted_windows": 3719,
+      "elapsed_seconds": 30.262413270771503,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_1.h5"
+    },
+    {
+      "archive": "MidFreq_2014_10.zip",
+      "mat_records": 7,
+      "accepted_records": 7,
+      "excluded_records": 0,
+      "accepted_windows": 119,
+      "elapsed_seconds": 0.916085496544838,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_10.h5"
+    },
+    {
+      "archive": "MidFreq_2014_11.zip",
+      "mat_records": 241,
+      "accepted_records": 241,
+      "excluded_records": 0,
+      "accepted_windows": 0,
+      "elapsed_seconds": 2.436731278896332,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_11.h5"
+    },
+    {
+      "archive": "MidFreq_2014_12.zip",
+      "mat_records": 101,
+      "accepted_records": 101,
+      "excluded_records": 0,
+      "accepted_windows": 1581,
+      "elapsed_seconds": 11.23939610272646,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_12.h5"
+    },
+    {
+      "archive": "MidFreq_2014_2.zip",
+      "mat_records": 12,
+      "accepted_records": 12,
+      "excluded_records": 0,
+      "accepted_windows": 204,
+      "elapsed_seconds": 1.3770475834608078,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_2.h5"
+    },
+    {
+      "archive": "MidFreq_2014_3.zip",
+      "mat_records": 115,
+      "accepted_records": 115,
+      "excluded_records": 0,
+      "accepted_windows": 1802,
+      "elapsed_seconds": 12.286619499325752,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_3.h5"
+    },
+    {
+      "archive": "MidFreq_2014_4.zip",
+      "mat_records": 201,
+      "accepted_records": 201,
+      "excluded_records": 0,
+      "accepted_windows": 3128,
+      "elapsed_seconds": 21.576983332633972,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_4.h5"
+    },
+    {
+      "archive": "MidFreq_2014_5.zip",
+      "mat_records": 151,
+      "accepted_records": 151,
+      "excluded_records": 0,
+      "accepted_windows": 2516,
+      "elapsed_seconds": 16.309321232140064,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_5.h5"
+    },
+    {
+      "archive": "MidFreq_2014_6.zip",
+      "mat_records": 33,
+      "accepted_records": 33,
+      "excluded_records": 0,
+      "accepted_windows": 527,
+      "elapsed_seconds": 3.5980381593108177,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_6.h5"
+    },
+    {
+      "archive": "MidFreq_2014_8.zip",
+      "mat_records": 9,
+      "accepted_records": 9,
+      "excluded_records": 0,
+      "accepted_windows": 136,
+      "elapsed_seconds": 0.9587073624134064,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_8.h5"
+    },
+    {
+      "archive": "MidFreq_2014_9.zip",
+      "mat_records": 14,
+      "accepted_records": 14,
+      "excluded_records": 0,
+      "accepted_windows": 221,
+      "elapsed_seconds": 1.4903196319937706,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_9.h5"
+    },
+    {
+      "archive": "MidFreq_2015_1.zip",
+      "mat_records": 155,
+      "accepted_records": 0,
+      "excluded_records": 155,
+      "accepted_windows": 0,
+      "elapsed_seconds": 8.637006253004074,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_1.h5"
+    },
+    {
+      "archive": "MidFreq_2015_10.zip",
+      "mat_records": 253,
+      "accepted_records": 253,
+      "excluded_records": 0,
+      "accepted_windows": 4267,
+      "elapsed_seconds": 29.538104467093945,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_10.h5"
+    },
+    {
+      "archive": "MidFreq_2015_11.zip",
+      "mat_records": 79,
+      "accepted_records": 79,
+      "excluded_records": 0,
+      "accepted_windows": 1156,
+      "elapsed_seconds": 8.910018503665924,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_11.h5"
+    },
+    {
+      "archive": "MidFreq_2015_12.zip",
+      "mat_records": 657,
+      "accepted_records": 610,
+      "excluded_records": 47,
+      "accepted_windows": 7779,
+      "elapsed_seconds": 61.670701794326305,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_12.h5"
+    },
+    {
+      "archive": "MidFreq_2015_2.zip",
+      "mat_records": 365,
+      "accepted_records": 365,
+      "excluded_records": 0,
+      "accepted_windows": 6154,
+      "elapsed_seconds": 42.362209141254425,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_2.h5"
+    },
+    {
+      "archive": "MidFreq_2015_3.zip",
+      "mat_records": 448,
+      "accepted_records": 448,
+      "excluded_records": 0,
+      "accepted_windows": 7361,
+      "elapsed_seconds": 56.40690506249666,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_3.h5"
+    },
+    {
+      "archive": "MidFreq_2015_4.zip",
+      "mat_records": 298,
+      "accepted_records": 298,
+      "excluded_records": 0,
+      "accepted_windows": 4590,
+      "elapsed_seconds": 51.824255138635635,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_4.h5"
+    },
+    {
+      "archive": "MidFreq_2015_5.zip",
+      "mat_records": 78,
+      "accepted_records": 78,
+      "excluded_records": 0,
+      "accepted_windows": 697,
+      "elapsed_seconds": 11.517116717994213,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_5.h5"
+    },
+    {
+      "archive": "MidFreq_2015_6.zip",
+      "mat_records": 46,
+      "accepted_records": 46,
+      "excluded_records": 0,
+      "accepted_windows": 765,
+      "elapsed_seconds": 5.363290071487427,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_6.h5"
+    },
+    {
+      "archive": "MidFreq_2015_7.zip",
+      "mat_records": 13,
+      "accepted_records": 13,
+      "excluded_records": 0,
+      "accepted_windows": 204,
+      "elapsed_seconds": 1.530938945710659,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_7.h5"
+    },
+    {
+      "archive": "MidFreq_2015_8.zip",
+      "mat_records": 70,
+      "accepted_records": 70,
+      "excluded_records": 0,
+      "accepted_windows": 170,
+      "elapsed_seconds": 7.256575174629688,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_8.h5"
+    },
+    {
+      "archive": "MidFreq_2015_9.zip",
+      "mat_records": 70,
+      "accepted_records": 70,
+      "excluded_records": 0,
+      "accepted_windows": 1088,
+      "elapsed_seconds": 8.207109995186329,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2015_9.h5"
+    },
+    {
+      "archive": "MidFreq_2016_1.zip",
+      "mat_records": 457,
+      "accepted_records": 457,
+      "excluded_records": 0,
+      "accepted_windows": 7308,
+      "elapsed_seconds": 50.78401279449463,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_1.h5"
+    },
+    {
+      "archive": "MidFreq_2016_10.zip",
+      "mat_records": 144,
+      "accepted_records": 144,
+      "excluded_records": 0,
+      "accepted_windows": 2448,
+      "elapsed_seconds": 16.78419481217861,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_10.h5"
+    },
+    {
+      "archive": "MidFreq_2016_11.zip",
+      "mat_records": 130,
+      "accepted_records": 130,
+      "excluded_records": 0,
+      "accepted_windows": 2210,
+      "elapsed_seconds": 14.622272528707981,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_11.h5"
+    },
+    {
+      "archive": "MidFreq_2016_12.zip",
+      "mat_records": 140,
+      "accepted_records": 140,
+      "excluded_records": 0,
+      "accepted_windows": 2363,
+      "elapsed_seconds": 15.34388755261898,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_12.h5"
+    },
+    {
+      "archive": "MidFreq_2016_2.zip",
+      "mat_records": 122,
+      "accepted_records": 122,
+      "excluded_records": 0,
+      "accepted_windows": 1949,
+      "elapsed_seconds": 13.376858122646809,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_2.h5"
+    },
+    {
+      "archive": "MidFreq_2016_3.zip",
+      "mat_records": 177,
+      "accepted_records": 177,
+      "excluded_records": 0,
+      "accepted_windows": 2361,
+      "elapsed_seconds": 20.180035792291164,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_3.h5"
+    },
+    {
+      "archive": "MidFreq_2016_4.zip",
+      "mat_records": 30,
+      "accepted_records": 30,
+      "excluded_records": 0,
+      "accepted_windows": 476,
+      "elapsed_seconds": 3.4026376754045486,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_4.h5"
+    },
+    {
+      "archive": "MidFreq_2016_5.zip",
+      "mat_records": 2,
+      "accepted_records": 2,
+      "excluded_records": 0,
+      "accepted_windows": 34,
+      "elapsed_seconds": 0.25707120448350906,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_5.h5"
+    },
+    {
+      "archive": "MidFreq_2016_6.zip",
+      "mat_records": 7,
+      "accepted_records": 7,
+      "excluded_records": 0,
+      "accepted_windows": 119,
+      "elapsed_seconds": 0.8564659878611565,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_6.h5"
+    },
+    {
+      "archive": "MidFreq_2016_7.zip",
+      "mat_records": 4,
+      "accepted_records": 4,
+      "excluded_records": 0,
+      "accepted_windows": 68,
+      "elapsed_seconds": 0.5052047744393349,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_7.h5"
+    },
+    {
+      "archive": "MidFreq_2016_8.zip",
+      "mat_records": 49,
+      "accepted_records": 49,
+      "excluded_records": 0,
+      "accepted_windows": 833,
+      "elapsed_seconds": 5.701708652079105,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_8.h5"
+    },
+    {
+      "archive": "MidFreq_2016_9.zip",
+      "mat_records": 35,
+      "accepted_records": 35,
+      "excluded_records": 0,
+      "accepted_windows": 595,
+      "elapsed_seconds": 4.110133543610573,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_9.h5"
+    },
+    {
+      "archive": "MidFreq_2017_1.zip",
+      "mat_records": 88,
+      "accepted_records": 88,
+      "excluded_records": 0,
+      "accepted_windows": 1445,
+      "elapsed_seconds": 9.854585267603397,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_1.h5"
+    },
+    {
+      "archive": "MidFreq_2017_10.zip",
+      "mat_records": 216,
+      "accepted_records": 216,
+      "excluded_records": 0,
+      "accepted_windows": 3672,
+      "elapsed_seconds": 25.843363769352436,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_10.h5"
+    },
+    {
+      "archive": "MidFreq_2017_12.zip",
+      "mat_records": 88,
+      "accepted_records": 88,
+      "excluded_records": 0,
+      "accepted_windows": 1479,
+      "elapsed_seconds": 10.669453382492065,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_12.h5"
+    },
+    {
+      "archive": "MidFreq_2017_2.zip",
+      "mat_records": 206,
+      "accepted_records": 206,
+      "excluded_records": 0,
+      "accepted_windows": 3502,
+      "elapsed_seconds": 23.65308314561844,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_2.h5"
+    },
+    {
+      "archive": "MidFreq_2017_3.zip",
+      "mat_records": 79,
+      "accepted_records": 79,
+      "excluded_records": 0,
+      "accepted_windows": 1292,
+      "elapsed_seconds": 8.959821946918964,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_3.h5"
+    },
+    {
+      "archive": "MidFreq_2017_4.zip",
+      "mat_records": 86,
+      "accepted_records": 86,
+      "excluded_records": 0,
+      "accepted_windows": 1445,
+      "elapsed_seconds": 9.372135758399963,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_4.h5"
+    },
+    {
+      "archive": "MidFreq_2017_5.zip",
+      "mat_records": 11,
+      "accepted_records": 11,
+      "excluded_records": 0,
+      "accepted_windows": 187,
+      "elapsed_seconds": 1.296518735587597,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_5.h5"
+    },
+    {
+      "archive": "MidFreq_2017_6.zip",
+      "mat_records": 19,
+      "accepted_records": 19,
+      "excluded_records": 0,
+      "accepted_windows": 323,
+      "elapsed_seconds": 2.2807041704654694,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_6.h5"
+    },
+    {
+      "archive": "MidFreq_2017_7.zip",
+      "mat_records": 16,
+      "accepted_records": 16,
+      "excluded_records": 0,
+      "accepted_windows": 272,
+      "elapsed_seconds": 1.9093477204442024,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_7.h5"
+    },
+    {
+      "archive": "MidFreq_2017_8.zip",
+      "mat_records": 14,
+      "accepted_records": 14,
+      "excluded_records": 0,
+      "accepted_windows": 238,
+      "elapsed_seconds": 1.6910599768161774,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_8.h5"
+    },
+    {
+      "archive": "MidFreq_2017_9.zip",
+      "mat_records": 116,
+      "accepted_records": 116,
+      "excluded_records": 0,
+      "accepted_windows": 1972,
+      "elapsed_seconds": 13.365117736160755,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2017_9.h5"
+    },
+    {
+      "archive": "MidFreq_2018_1.zip",
+      "mat_records": 175,
+      "accepted_records": 175,
+      "excluded_records": 0,
+      "accepted_windows": 2975,
+      "elapsed_seconds": 20.100380405783653,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2018_1.h5"
+    },
+    {
+      "archive": "MidFreq_2018_2.zip",
+      "mat_records": 136,
+      "accepted_records": 136,
+      "excluded_records": 0,
+      "accepted_windows": 2244,
+      "elapsed_seconds": 17.823686473071575,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2018_2.h5"
+    },
+    {
+      "archive": "MidFreq_2018_3.zip",
+      "mat_records": 79,
+      "accepted_records": 79,
+      "excluded_records": 0,
+      "accepted_windows": 1343,
+      "elapsed_seconds": 13.209641873836517,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2018_3.h5"
+    },
+    {
+      "archive": "MidFreq_2018_4.zip",
+      "mat_records": 16,
+      "accepted_records": 16,
+      "excluded_records": 0,
+      "accepted_windows": 272,
+      "elapsed_seconds": 2.7315641567111015,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2018_4.h5"
+    },
+    {
+      "archive": "MidFreq_2018_8.zip",
+      "mat_records": 1,
+      "accepted_records": 1,
+      "excluded_records": 0,
+      "accepted_windows": 0,
+      "elapsed_seconds": 0.06000374257564545,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2018_8.h5"
+    },
+    {
+      "archive": "MidFreq_2019_11.zip",
+      "mat_records": 67,
+      "accepted_records": 0,
+      "excluded_records": 67,
+      "accepted_windows": 0,
+      "elapsed_seconds": 7.4467508643865585,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2019_11.h5"
+    },
+    {
+      "archive": "MidFreq_2020_2.zip",
+      "mat_records": 154,
+      "accepted_records": 0,
+      "excluded_records": 154,
+      "accepted_windows": 0,
+      "elapsed_seconds": 15.771043248474598,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2020_2.h5"
+    },
+    {
+      "archive": "MidFreq_2020_3.zip",
+      "mat_records": 57,
+      "accepted_records": 0,
+      "excluded_records": 57,
+      "accepted_windows": 0,
+      "elapsed_seconds": 5.700750596821308,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2020_3.h5"
+    },
+    {
+      "archive": "MidFreq_2020_4.zip",
+      "mat_records": 120,
+      "accepted_records": 0,
+      "excluded_records": 120,
+      "accepted_windows": 0,
+      "elapsed_seconds": 11.686088591814041,
+      "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2020_4.h5"
+    }
+  ]
+}

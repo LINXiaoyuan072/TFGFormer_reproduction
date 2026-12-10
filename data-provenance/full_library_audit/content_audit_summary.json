@@ -1,0 +1,23 @@
+{
+  "official_archive_count": 58,
+  "usable_archive_count": 56,
+  "content_audited_archive_count": 56,
+  "official_truncated_archives": [
+    "MidFreq_2019_12.zip",
+    "MidFreq_2020_1.zip"
+  ],
+  "record_count": 7569,
+  "accepted_record_count": 6969,
+  "excluded_record_count": 600,
+  "accepted_window_count": 97287,
+  "records_with_nonfinite_values": 930,
+  "preprocessing": {
+    "sample_rate_hz": 10,
+    "axis": "Z",
+    "trim_initial_samples": 867,
+    "window_length": 1024,
+    "stride": 1024,
+    "normalization": "none"
+  },
+  "completion": "complete"
+}

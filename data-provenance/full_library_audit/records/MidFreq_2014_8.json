@@ -1,0 +1,280 @@
+{
+  "archive": "MidFreq_2014_8.zip",
+  "zip_access": {
+    "mode": "original",
+    "virtual_suffix_bytes": 0
+  },
+  "mat_records": 9,
+  "accepted_records": 9,
+  "excluded_records": 0,
+  "accepted_windows": 136,
+  "sensor_mapping": [
+    {
+      "model_channel_1based": 1,
+      "logger_channel": 2,
+      "sensor_name": "H1 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 2,
+      "logger_channel": 1,
+      "sensor_name": "H1 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 3,
+      "logger_channel": 3,
+      "sensor_name": "H2 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 4,
+      "logger_channel": 4,
+      "sensor_name": "H3 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 5,
+      "logger_channel": 5,
+      "sensor_name": "H3 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 6,
+      "logger_channel": 6,
+      "sensor_name": "H4 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 7,
+      "logger_channel": 7,
+      "sensor_name": "H4 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 8,
+      "logger_channel": 8,
+      "sensor_name": "H5 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 9,
+      "logger_channel": 9,
+      "sensor_name": "H5 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 10,
+      "logger_channel": 10,
+      "sensor_name": "H6 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 11,
+      "logger_channel": 11,
+      "sensor_name": "H6 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 12,
+      "logger_channel": 12,
+      "sensor_name": "H7 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 13,
+      "logger_channel": 13,
+      "sensor_name": "H7 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 14,
+      "logger_channel": 14,
+      "sensor_name": "H8 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 15,
+      "logger_channel": 16,
+      "sensor_name": "H9 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 16,
+      "logger_channel": 15,
+      "sensor_name": "H9 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    }
+  ],
+  "records": [
+    {
+      "record_index": 0,
+      "recording": "2014_8/HB141M-2014-08-04_02-38-49_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18605,
+      "payload_bytes": 11379397,
+      "nonfinite_values": 77,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.0009955623959528434,
+      "mean_abs_g": 0.0008151735584463084,
+      "max_abs_g": 0.006809612270444632,
+      "dominant_frequency_hz": 0.14189733942488578
+    },
+    {
+      "record_index": 1,
+      "recording": "2014_8/HB141M-2014-08-09_15-29-06_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11794693,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.006967699207874051,
+      "mean_abs_g": 0.005461156783698501,
+      "max_abs_g": 0.03649298846721649,
+      "dominant_frequency_hz": 0.20698924731182797
+    },
+    {
+      "record_index": 2,
+      "recording": "2014_8/HB141M-2014-08-09_16-20-02_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11794252,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.006927056334335989,
+      "mean_abs_g": 0.005403654450699085,
+      "max_abs_g": 0.038011372089385986,
+      "dominant_frequency_hz": 0.20591397849462365
+    },
+    {
+      "record_index": 3,
+      "recording": "2014_8/HB141M-2014-08-09_18-24-31_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 10967453,
+      "nonfinite_values": 37200,
+      "accepted_windows": 0,
+      "nonfinite_windows": 17,
+      "rms_g": 0.007479822611110704,
+      "mean_abs_g": 0.005861893043290819,
+      "max_abs_g": 0.04005260020494461,
+      "dominant_frequency_hz": 0.14193548387096774
+    },
+    {
+      "record_index": 4,
+      "recording": "2014_8/HB141M-2014-08-09_19-09-28_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11830859,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.009333104521575823,
+      "mean_abs_g": 0.007299093714724806,
+      "max_abs_g": 0.050486426800489426,
+      "dominant_frequency_hz": 0.1424731182795699
+    },
+    {
+      "record_index": 5,
+      "recording": "2014_8/HB141M-2014-08-09_19-40-28_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11820345,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.007697486280432531,
+      "mean_abs_g": 0.0060513797257846485,
+      "max_abs_g": 0.039248306304216385,
+      "dominant_frequency_hz": 0.20698924731182797
+    },
+    {
+      "record_index": 6,
+      "recording": "2014_8/HB141M-2014-08-11_01-34-11_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11811769,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.00684420116709713,
+      "mean_abs_g": 0.0053149761287233825,
+      "max_abs_g": 0.03922941908240318,
+      "dominant_frequency_hz": 0.1435483870967742
+    },
+    {
+      "record_index": 7,
+      "recording": "2014_8/HB141M-2014-08-11_03-26-21_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11823333,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.007258779647544245,
+      "mean_abs_g": 0.005571670964131887,
+      "max_abs_g": 0.04160240665078163,
+      "dominant_frequency_hz": 0.20806451612903226
+    },
+    {
+      "record_index": 8,
+      "recording": "2014_8/HB141M-2014-08-11_04-52-55_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 11812577,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.006603296748580394,
+      "mean_abs_g": 0.005199917272487124,
+      "max_abs_g": 0.03360902518033981,
+      "dominant_frequency_hz": 0.20376344086021506
+    }
+  ],
+  "elapsed_seconds": 0.9587073624134064,
+  "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2014_8.h5"
+}

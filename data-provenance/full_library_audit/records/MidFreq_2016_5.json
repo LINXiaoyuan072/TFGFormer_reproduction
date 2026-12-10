@@ -1,0 +1,175 @@
+{
+  "archive": "MidFreq_2016_5.zip",
+  "zip_access": {
+    "mode": "original",
+    "virtual_suffix_bytes": 0
+  },
+  "mat_records": 2,
+  "accepted_records": 2,
+  "excluded_records": 0,
+  "accepted_windows": 34,
+  "sensor_mapping": [
+    {
+      "model_channel_1based": 1,
+      "logger_channel": 2,
+      "sensor_name": "H1 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 2,
+      "logger_channel": 1,
+      "sensor_name": "H1 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 3,
+      "logger_channel": 3,
+      "sensor_name": "H2 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 4,
+      "logger_channel": 4,
+      "sensor_name": "H3 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 5,
+      "logger_channel": 5,
+      "sensor_name": "H3 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 6,
+      "logger_channel": 6,
+      "sensor_name": "H4 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 7,
+      "logger_channel": 7,
+      "sensor_name": "H4 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 8,
+      "logger_channel": 8,
+      "sensor_name": "H5 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 9,
+      "logger_channel": 9,
+      "sensor_name": "H5 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 10,
+      "logger_channel": 10,
+      "sensor_name": "H6 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 11,
+      "logger_channel": 11,
+      "sensor_name": "H6 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 12,
+      "logger_channel": 12,
+      "sensor_name": "H7 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 13,
+      "logger_channel": 13,
+      "sensor_name": "H7 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 14,
+      "logger_channel": 14,
+      "sensor_name": "H8 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 15,
+      "logger_channel": 16,
+      "sensor_name": "H9 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 16,
+      "logger_channel": 15,
+      "sensor_name": "H9 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    }
+  ],
+  "records": [
+    {
+      "record_index": 0,
+      "recording": "2016_5/HB141M-2016-05-07_12-36-56_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 13088188,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.02739644701306381,
+      "mean_abs_g": 0.02275387086566974,
+      "max_abs_g": 0.06575632095336914,
+      "dominant_frequency_hz": 0.2064516129032258
+    },
+    {
+      "record_index": 1,
+      "recording": "2016_5/HB141M-2016-05-07_13-29-35_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 18600,
+      "payload_bytes": 13083079,
+      "nonfinite_values": 0,
+      "accepted_windows": 17,
+      "nonfinite_windows": 0,
+      "rms_g": 0.028052718262041556,
+      "mean_abs_g": 0.023539105445678644,
+      "max_abs_g": 0.0710492879152298,
+      "dominant_frequency_hz": 0.20698924731182797
+    }
+  ],
+  "elapsed_seconds": 0.25707120448350906,
+  "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2016_5.h5"
+}

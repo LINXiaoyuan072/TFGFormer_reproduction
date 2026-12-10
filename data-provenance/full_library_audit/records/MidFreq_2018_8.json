@@ -1,0 +1,160 @@
+{
+  "archive": "MidFreq_2018_8.zip",
+  "zip_access": {
+    "mode": "original",
+    "virtual_suffix_bytes": 0
+  },
+  "mat_records": 1,
+  "accepted_records": 1,
+  "excluded_records": 0,
+  "accepted_windows": 0,
+  "sensor_mapping": [
+    {
+      "model_channel_1based": 1,
+      "logger_channel": 2,
+      "sensor_name": "H1 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 2,
+      "logger_channel": 1,
+      "sensor_name": "H1 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 3,
+      "logger_channel": 3,
+      "sensor_name": "H2 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 4,
+      "logger_channel": 4,
+      "sensor_name": "H3 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 5,
+      "logger_channel": 5,
+      "sensor_name": "H3 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 6,
+      "logger_channel": 6,
+      "sensor_name": "H4 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 7,
+      "logger_channel": 7,
+      "sensor_name": "H4 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 8,
+      "logger_channel": 8,
+      "sensor_name": "H5 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 9,
+      "logger_channel": 9,
+      "sensor_name": "H5 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 10,
+      "logger_channel": 10,
+      "sensor_name": "H6 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 11,
+      "logger_channel": 11,
+      "sensor_name": "H6 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 12,
+      "logger_channel": 12,
+      "sensor_name": "H7 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 13,
+      "logger_channel": 13,
+      "sensor_name": "H7 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 14,
+      "logger_channel": 14,
+      "sensor_name": "H8 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 15,
+      "logger_channel": 16,
+      "sensor_name": "H9 Vest",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    },
+    {
+      "model_channel_1based": 16,
+      "logger_channel": 15,
+      "sensor_name": "H9 East",
+      "component": "z",
+      "unit": "g",
+      "location": "inside bridge deck"
+    }
+  ],
+  "records": [
+    {
+      "record_index": 0,
+      "recording": "2018_8/HB141M-2018-08-31_08-14-01_MidFreq.mat",
+      "status": "accepted",
+      "sample_rate_hz": 10.0,
+      "samples": 11665,
+      "payload_bytes": 439749,
+      "nonfinite_values": 186640,
+      "accepted_windows": 0,
+      "nonfinite_windows": 10,
+      "rms_g": null,
+      "mean_abs_g": null,
+      "max_abs_g": null,
+      "dominant_frequency_hz": null
+    }
+  ],
+  "elapsed_seconds": 0.06000374257564545,
+  "window_store": "/zeron-vepfs/tjqc/xiaoyuan.lin/TFGFormer_reproduction/data/audits/hardanger_all_months/window_store/MidFreq_2018_8.h5"
+}

@@ -52,6 +52,8 @@ CUDA 库复用脚本仅用于原开发机环境重建；新机器应优先按 re
 - `checkpoints/course_one_day_20261202/`：24 次正式实验各自的最佳权重，仅含 `best.pt`，不含续训用 `last.pt`。
 - `published_results/`：与上述 25 个权重逐一对应的 `run.json`、`history.json` 和 `metrics.json`。
 - `docs/full_reproduction/`：完整复现流程、论文精读和小组分享说明。
+- `data-provenance/splits/`：完整 S25 与一天计划的精确窗口划分清单；删除本地数据后仍可据此重建同一数据集。
+- `data-provenance/full_library_audit/`：Hardanger 全库审计清单，不含大型 HDF5 缓存。
 - `scripts/full_reproduction/`：全库审计、数据构建、训练、评估、消融和绘图代码。
 
 24 次实验由以下矩阵组成：TFGFormer 与 DilateFormer 分别运行 S25/S50/S75 × 3 seeds，共 18 次；Standard-MHA 与 Without-MSDF 分别运行 S75 × 3 seeds，共 6 次。文件清单和使用边界见 [PUBLISHED_ARTIFACTS.md](PUBLISHED_ARTIFACTS.md)。
